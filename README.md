@@ -1,7 +1,7 @@
 <!-- Animated name header (assets/header.svg) — click goes to the portfolio -->
 <p align="center">
   <a href="https://rohandhungana.com.np" title="Visit my portfolio →">
-    <img src="./assets/header.svg" alt="Rohan Dhungana — Backend Engineer" width="100%" />
+    <img src="./assets/header.svg?v=3" alt="Rohan Dhungana — Backend Engineer" width="100%" />
   </a>
 </p>
 
