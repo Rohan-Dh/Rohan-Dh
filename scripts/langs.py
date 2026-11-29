@@ -9,8 +9,8 @@ from xml.sax.saxutils import escape
 SKIP = {"HTML", "CSS", "SCSS"}
 TOP = 6
 THEMES = {
-    "languages.svg": dict(title="#0b7a6f", text="#24292f", muted="#57606a", track="#eaeef2"),
-    "languages-dark.svg": dict(title="#2dd4bf", text="#c9d1d9", muted="#8b949e", track="#21262d"),
+    "languages.svg": dict(title="#c1121f", text="#24292f", muted="#57606a", track="#eaeef2"),
+    "languages-dark.svg": dict(title="#f4c430", text="#c9d1d9", muted="#8b949e", track="#21262d"),
 }
 
 

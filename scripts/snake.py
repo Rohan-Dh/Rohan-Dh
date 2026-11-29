@@ -8,8 +8,8 @@ from collections import deque
 
 LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
 PALETTES = {
-    "github-snake.svg": dict(bg="none", cells=["#ebedf0", "#9be9a8", "#40c463", "#30a14e", "#216e39"], head="#0b7a6f", tail="#99d8cf"),
-    "github-snake-dark.svg": dict(bg="none", cells=["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353"], head="#2dd4bf", tail="#134e4a"),
+    "github-snake.svg": dict(bg="none", cells=["#ebedf0", "#fde9b0", "#f4c430", "#e07a1f", "#c1121f"], head="#1d3557", tail="#a8c5e6"),
+    "github-snake-dark.svg": dict(bg="none", cells=["#161b22", "#4a1416", "#9d1c1f", "#e63946", "#f4c430"], head="#4cc9f0", tail="#1d3557"),
 }
 PITCH, CELL, STEP, PAUSE, START_LEN = 16, 12, 0.09, 1.5, 3
 MAX_LEN = 60  # past this a 7-row board turns into a purple carpet

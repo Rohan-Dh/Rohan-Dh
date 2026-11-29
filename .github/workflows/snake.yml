@@ -21,6 +21,7 @@ jobs:
       - run: |
           python3 scripts/snake.py ${{ github.repository_owner }} dist
           python3 scripts/langs.py ${{ github.repository_owner }} dist
+          python3 scripts/activity.py ${{ github.repository_owner }} dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
