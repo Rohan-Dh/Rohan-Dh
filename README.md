@@ -1,47 +1,90 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=5"><img src="./assets/header-light.svg?v=5" alt="Rohan Dhungana, backend developer" width="100%"></picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=6">
+  <img src="./assets/header-light.svg?v=6" alt="Rohan Dhungana, backend developer at Nest Nepal" width="100%">
+</picture>
 
-I'm Rohan, a backend developer from Nepal. I work at [Nest Nepal](https://github.com/Nest-Nepal) on NestSMS, a multi-tenant SMS platform. I'm open to remote work.
+<p>
+  <a href="https://rohandhungana.com.np"><img src="https://img.shields.io/badge/Portfolio-rohandhungana.com.np-0b7a6f?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://linkedin.com/in/rohan-dhungana"><img src="https://img.shields.io/badge/LinkedIn-rohan--dhungana-0b7a6f?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:rohandhungana2002@gmail.com"><img src="https://img.shields.io/badge/Email-rohandhungana2002%40gmail.com-0b7a6f?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-[Portfolio](https://rohandhungana.com.np) · [LinkedIn](https://linkedin.com/in/rohan-dhungana) · [Email](mailto:rohandhungana2002@gmail.com)
+I'm Rohan, a backend developer from Nepal. I like understanding how software works behind the scenes, and most of my time goes into APIs, databases, background jobs and the servers they run on. I'm open to remote work.
 
-## What I work on
+## Experience
 
-At Nest Nepal I work on the NestSMS backend: TypeScript, Node and Express on PostgreSQL.
+**Backend Developer at [Nest Nepal](https://github.com/Nest-Nepal)** · NestSMS, a multi-tenant bulk SMS platform
 
-- API keys, permissions and 2FA, with tenant isolation so one customer never sees another's data
-- Webhook delivery and scheduled jobs on BullMQ and Redis
-- Moving the database from MariaDB to PostgreSQL
+- Build REST APIs in Node.js, Express and TypeScript, using Prisma on PostgreSQL and MySQL/MariaDB
+- Process SMS and bulk messaging through BullMQ workers on Redis, along with scheduled background jobs
+- Write database migrations, including moving production data from MariaDB to PostgreSQL
+- Run services in Docker on Linux VPS servers, and troubleshoot problems in production
+- Work in a Git workflow with feature branches and pull-request reviews
 
-## Tools I use
+## Tech stack
 
-- Languages: TypeScript, JavaScript, Python, C
-- Backend: Node, Express, Django, Django REST Framework
-- Data: PostgreSQL, MySQL, Redis
-- Frontend: React
-- Infra: Linux, Docker, Nginx, Apache, DNS (BIND), SSL/TLS, load balancing
-- Other: Git, WebSockets
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cexpress%2Cnestjs%2Cprisma%2Cpostgres%2Cmysql%2Credis%2Cdocker%2Clinux%2Carch%2Cnginx%2Cgit%2Cgithub%2Cpython%2Cdjango%2Creact&perline=9&theme=dark">
+  <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Cnodejs%2Cexpress%2Cnestjs%2Cprisma%2Cpostgres%2Cmysql%2Credis%2Cdocker%2Clinux%2Carch%2Cnginx%2Cgit%2Cgithub%2Cpython%2Cdjango%2Creact&perline=9&theme=light" alt="TypeScript, JavaScript, Node.js, Express, NestJS, Prisma, PostgreSQL, MySQL, Redis, Docker, Linux, Arch Linux, Nginx, Git, GitHub, Python, Django, React">
+</picture>
 
 ## Projects
 
-- [URL_SHORTENER_SERVER](https://github.com/Rohan-Dh/URL_SHORTENER_SERVER) and [URL_SHORTENER_CLIENT](https://github.com/Rohan-Dh/URL_SHORTENER_CLIENT): a URL shortener, API and client (TypeScript)
-- [OAuth-with-Auth-Resource-and-Client](https://github.com/Rohan-Dh/OAuth-with-Auth-Resource-and-Client): OAuth with an auth server, a resource server and a client (JavaScript)
-- [NESTJS-CRUD](https://github.com/Rohan-Dh/NESTJS-CRUD) (TypeScript)
-- [Queue](https://github.com/Rohan-Dh/Queue) (JavaScript) and [Redis-Practice](https://github.com/Rohan-Dh/Redis-Practice) (TypeScript)
-- [Web-Socket](https://github.com/Rohan-Dh/Web-Socket) (JavaScript)
-- [Sales](https://github.com/Rohan-Dh/Sales) (TypeScript) and [MarketStat](https://github.com/Rohan-Dh/MarketStat) (Python)
-- [DSA](https://github.com/Rohan-Dh/DSA) and [Numerical_Method](https://github.com/Rohan-Dh/Numerical_Method), practice in C
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohan-Dh/URL_SHORTENER_SERVER"><b>URL Shortener</b></a> · <a href="https://github.com/Rohan-Dh/URL_SHORTENER_CLIENT">client</a><br>
+      Short links with custom aliases, expiry, and click analytics by device and location. The API validates input with Zod; the frontend is Next.js.<br>
+      <sub>TypeScript · Express · Prisma · MySQL · Next.js</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohan-Dh/Sales"><b>Sales</b></a><br>
+      A sales API with JWT auth, role and permission guards, batch sale entry and a leaderboard. It's documented with Swagger, and PostgreSQL runs in Docker.<br>
+      <sub>NestJS · TypeORM · PostgreSQL · Docker · Swagger</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohan-Dh/OAuth-with-Auth-Resource-and-Client"><b>OAuth with PKCE</b></a><br>
+      The OAuth 2.0 authorization-code flow with PKCE, built from scratch as three apps: an auth server, a resource server that checks scopes, and a client.<br>
+      <sub>Node.js · Express · JWT</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohan-Dh/NESTJS-CRUD"><b>NestJS Auth &amp; Users</b></a><br>
+      A user API with JWT and Google sign-in, role guards, and user, role and permission entities.<br>
+      <sub>NestJS · TypeORM · MySQL · Redis</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohan-Dh/Queue"><b>Message Queue</b></a><br>
+      An Express API that queues messages in Bull, retrying failed jobs with exponential backoff, behind JWT auth.<br>
+      <sub>Node.js · Bull · Redis · MySQL</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Rohan-Dh/MarketStat"><b>MarketStat</b></a><br>
+      Tracks items you hold and sell, records profit or loss on each sale, and charts sales with Chart.js.<br>
+      <sub>Python · Django · Chart.js</sub>
+    </td>
+  </tr>
+</table>
 
-## Setup
+Smaller experiments: [Web-Socket](https://github.com/Rohan-Dh/Web-Socket) (a Socket.IO chat), [Redis-Practice](https://github.com/Rohan-Dh/Redis-Practice), and [DSA](https://github.com/Rohan-Dh/DSA) and [Numerical_Method](https://github.com/Rohan-Dh/Numerical_Method) in C.
 
-I use Omarchy (Arch Linux with Hyprland) as my daily driver.
+## Outside work
 
-<!-- TODO(Rohan): hobbies, if you want a line about them -->
+- **Linux:** I daily-drive Omarchy (Arch Linux with Hyprland) and keep tuning my desktop, terminal and dev setup
+- **Open source:** I follow open-source projects on GitHub and want to contribute more
+- **Keyboards:** mechanical keyboards, especially Hall Effect switches
+- **Motorcycles:** how they work, and comparing models
+- **New tools:** trying developer tools, AI coding agents and infrastructure
+
+I'm most interested in backend architecture, DevOps and distributed systems.
 
 ## Activity
 
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Rohan-Dh&hide_border=true&bg_color=00000000&show_icons=true&count_private=true&title_color=2dd4bf&text_color=c9d1d9&icon_color=2dd4bf"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohan-Dh&hide_border=true&bg_color=00000000&show_icons=true&count_private=true&title_color=0b7a6f&text_color=24292f&icon_color=0b7a6f" alt="GitHub stats for Rohan-Dh"></picture>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Dh&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=2dd4bf&text_color=c9d1d9"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Dh&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0b7a6f&text_color=24292f" alt="Most used languages"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohan-Dh/Rohan-Dh/output/languages-dark.svg"><img src="https://raw.githubusercontent.com/Rohan-Dh/Rohan-Dh/output/languages.svg" alt="Most used languages"></picture>
 </p>
 
 <!-- Generated daily by .github/workflows/snake.yml onto the `output` branch -->
@@ -55,4 +98,4 @@ I use Omarchy (Arch Linux with Hyprland) as my daily driver.
 
 ## Contact
 
-> Best way to reach me is [email](mailto:rohandhungana2002@gmail.com) or [LinkedIn](https://linkedin.com/in/rohan-dhungana). More about me at [rohandhungana.com.np](https://rohandhungana.com.np).
+The best way to reach me is by [email](mailto:rohandhungana2002@gmail.com) or on [LinkedIn](https://linkedin.com/in/rohan-dhungana). There's more about me at [rohandhungana.com.np](https://rohandhungana.com.np).

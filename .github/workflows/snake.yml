@@ -18,7 +18,9 @@ jobs:
       - uses: actions/checkout@v4
 
       # growing snake: scripts/snake.py (stdlib only, no setup needed)
-      - run: python3 scripts/snake.py ${{ github.repository_owner }} dist
+      - run: |
+          python3 scripts/snake.py ${{ github.repository_owner }} dist
+          python3 scripts/langs.py ${{ github.repository_owner }} dist
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
