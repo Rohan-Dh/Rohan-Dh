@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-label="Rohan Dhungana, backend developer">
+  <title>Rohan Dhungana, backend developer</title>
+  <text x="24" y="62" font-family="-apple-system, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="48" font-weight="700" fill="#24292f">Rohan Dhungana</text>
+  <rect x="24" y="78" width="72" height="3" rx="1.5" fill="#0b7a6f">
+    <animate attributeName="width" from="0" to="72" dur="0.8s" begin="0.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.2 0 0 1"/>
+  </rect>
+  <text x="24" y="112" font-family="'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace" font-size="18" font-weight="400" fill="#57606a">backend developer at Nest Nepal
+    <animate attributeName="opacity" from="0" to="1" dur="0.6s" begin="0.6s" fill="freeze"/>
+  </text>
+</svg>

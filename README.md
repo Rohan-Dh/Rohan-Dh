@@ -1,101 +1,47 @@
-<!-- Animated name header (assets/header.svg) — click goes to the portfolio -->
-<p align="center">
-  <a href="https://rohandhungana.com.np" title="Visit my portfolio →">
-    <img src="./assets/header.svg?v=4" alt="Rohan Dhungana — Backend Engineer" width="100%" />
-  </a>
-</p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg?v=5"><img src="./assets/header-light.svg?v=5" alt="Rohan Dhungana, backend developer" width="100%"></picture>
 
-<p align="center">
-  <a href="https://rohandhungana.com.np">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=640&lines=Building+reliable+backend+systems;TypeScript+%7C+Node.js+%7C+NestJS+%7C+Django;PostgreSQL+%7C+Redis+%7C+Queues+%7C+Webhooks;Docker+%7C+CI%2FCD+%7C+Linux+%7C+Networking" alt="Typing SVG" />
-  </a>
-</p>
+I'm Rohan, a backend developer from Nepal. I work at [Nest Nepal](https://github.com/Nest-Nepal) on NestSMS, a multi-tenant SMS platform. I'm open to remote work.
 
-<p align="center">
-  <a href="https://rohandhungana.com.np"><img src="https://img.shields.io/badge/Portfolio-rohandhungana.com.np-22d3ee?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/rohan-dhungana"><img src="https://img.shields.io/badge/LinkedIn-Rohan%20Dhungana-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:rohandhungana2002@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=Rohan-Dh&label=Profile%20views&color=818cf8&style=for-the-badge" alt="Profile views" />
-</p>
+[Portfolio](https://rohandhungana.com.np) · [LinkedIn](https://linkedin.com/in/rohan-dhungana) · [Email](mailto:rohandhungana2002@gmail.com)
 
----
+## What I work on
 
-## 👨‍💻 About Me
+At Nest Nepal I work on the NestSMS backend: TypeScript, Node and Express on PostgreSQL.
 
-I build backend systems that stay **reliable, secure, and maintainable** as they grow: APIs, auth, data models, background jobs, and the infrastructure they run on. I like turning messy business workflows into clean, predictable backend logic.
+- API keys, permissions and 2FA, with tenant isolation so one customer never sees another's data
+- Webhook delivery and scheduled jobs on BullMQ and Redis
+- Moving the database from MariaDB to PostgreSQL
 
-```ts
-const rohan = {
-  role:        "Backend Engineer @ Nest Nepal",
-  location:    "Nepal 🇳🇵 · open to remote",
-  focus:       ["API design", "multi-tenant SaaS", "auth & permissions", "async jobs"],
-  dataLayer:   ["PostgreSQL", "MySQL / MariaDB", "Redis"],
-  shipping:    ["Docker", "GitHub Actions", "Nginx", "Linux servers"],
-  network:     ["DNS (BIND)", "SSL/TLS", "load balancing", "reverse proxies"],
-  dailyDriver: "Omarchy (Arch + Hyprland) + a terminal",
-  motto:       "Make it work, make it right, make it boring to operate.",
-};
-```
+## Tools I use
 
-## 💼 Experience
+- Languages: TypeScript, JavaScript, Python, C
+- Backend: Node, Express, Django, Django REST Framework
+- Data: PostgreSQL, MySQL, Redis
+- Frontend: React
+- Infra: Linux, Docker, Nginx, Apache, DNS (BIND), SSL/TLS, load balancing
+- Other: Git, WebSockets
 
-**Backend Engineer at [Nest Nepal](https://github.com/Nest-Nepal)**
-Working on **NestSMS**, a multi-tenant SMS platform:
+## Projects
 
-- 🔐 API-key auth, scoped permissions, 2FA, and tenant isolation in the middleware layer
-- 📬 Webhook delivery with **BullMQ + Redis** workers, retries, and scheduled jobs (billing, reminders, sweeps)
-- 🗄️ Data migration from **MariaDB → PostgreSQL**, plus schema and query work
-- 🔀 Git flow with feature branches, PR reviews, and CI checks before anything reaches `development`
+- [URL_SHORTENER_SERVER](https://github.com/Rohan-Dh/URL_SHORTENER_SERVER) and [URL_SHORTENER_CLIENT](https://github.com/Rohan-Dh/URL_SHORTENER_CLIENT): a URL shortener, API and client (TypeScript)
+- [OAuth-with-Auth-Resource-and-Client](https://github.com/Rohan-Dh/OAuth-with-Auth-Resource-and-Client): OAuth with an auth server, a resource server and a client (JavaScript)
+- [NESTJS-CRUD](https://github.com/Rohan-Dh/NESTJS-CRUD) (TypeScript)
+- [Queue](https://github.com/Rohan-Dh/Queue) (JavaScript) and [Redis-Practice](https://github.com/Rohan-Dh/Redis-Practice) (TypeScript)
+- [Web-Socket](https://github.com/Rohan-Dh/Web-Socket) (JavaScript)
+- [Sales](https://github.com/Rohan-Dh/Sales) (TypeScript) and [MarketStat](https://github.com/Rohan-Dh/MarketStat) (Python)
+- [DSA](https://github.com/Rohan-Dh/DSA) and [Numerical_Method](https://github.com/Rohan-Dh/Numerical_Method), practice in C
 
-## 🛠️ Tech Stack
+## Setup
 
-<table>
-  <tr>
-    <td align="right"><b>Languages</b></td>
-    <td><img src="https://skillicons.dev/icons?i=ts,js,python,c,cpp,bash&theme=dark" alt="Languages" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,django,graphql&theme=dark" alt="Backend" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,prisma&theme=dark" alt="Data" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>DevOps & Infra</b></td>
-    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,linux,arch,cloudflare&theme=dark" alt="DevOps" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Frontend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" alt="Frontend" /></td>
-  </tr>
-  <tr>
-    <td align="right"><b>Tools</b></td>
-    <td><img src="https://skillicons.dev/icons?i=git,github,postman,vscode,neovim&theme=dark" alt="Tools" /></td>
-  </tr>
-</table>
+I use Omarchy (Arch Linux with Hyprland) as my daily driver.
 
-## 🚀 Featured Projects
+<!-- TODO(Rohan): hobbies, if you want a line about them -->
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**URL Shortener (Server)**](https://github.com/Rohan-Dh/URL_SHORTENER_SERVER) · [Client](https://github.com/Rohan-Dh/URL_SHORTENER_CLIENT) | Full-stack link shortener with its own API and UI | ![TS](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
-| [**OAuth: Auth, Resource & Client**](https://github.com/Rohan-Dh/OAuth-with-Auth-Resource-and-Client) | Authorization server, resource server and client wired together end to end | ![Node](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) |
-| [**NestJS CRUD**](https://github.com/Rohan-Dh/NESTJS-CRUD) | Layered NestJS REST API | ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) |
-| [**Queue**](https://github.com/Rohan-Dh/Queue) · [**Redis Practice**](https://github.com/Rohan-Dh/Redis-Practice) | Background jobs and caching patterns with Redis | ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white) |
-| [**Web-Socket**](https://github.com/Rohan-Dh/Web-Socket) | Real-time messaging over WebSockets | ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| [**MarketStat**](https://github.com/Rohan-Dh/MarketStat) | Market data scraping and stats | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+## Activity
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rohan-Dh&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee&icon_color=e879f9" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Dh&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=22d3ee" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Rohan-Dh&theme=tokyonight&hide_border=true&background=0d1117&ring=22d3ee&fire=e879f9&currStreakLabel=22d3ee" alt="GitHub streak" />
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Rohan-Dh&hide_border=true&bg_color=00000000&show_icons=true&count_private=true&title_color=2dd4bf&text_color=c9d1d9&icon_color=2dd4bf"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Rohan-Dh&hide_border=true&bg_color=00000000&show_icons=true&count_private=true&title_color=0b7a6f&text_color=24292f&icon_color=0b7a6f" alt="GitHub stats for Rohan-Dh"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Dh&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=2dd4bf&text_color=c9d1d9"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohan-Dh&layout=compact&langs_count=6&hide_border=true&bg_color=00000000&title_color=0b7a6f&text_color=24292f" alt="Most used languages"></picture>
 </p>
 
 <!-- Generated daily by .github/workflows/snake.yml onto the `output` branch -->
@@ -103,23 +49,10 @@ Working on **NestSMS**, a multi-tenant SMS platform:
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohan-Dh/Rohan-Dh/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rohan-Dh/Rohan-Dh/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/Rohan-Dh/Rohan-Dh/output/github-snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/Rohan-Dh/Rohan-Dh/output/github-snake.svg" />
   </picture>
 </p>
 
-## 🌱 Right Now
+## Contact
 
-- 📚 Going deeper into **distributed systems**, queues and observability
-- 🐳 Tightening **Docker + CI/CD** pipelines so deploys are boring
-- 🌐 Getting hands-on with **networking**: DNS, TLS, reverse proxies, load balancing
-- 🐧 Tweaking my **Omarchy / Hyprland** setup more than I should
-
-<!-- TODO(Rohan): add your hobbies here, e.g. "🎮 ... · 📖 ... · ⚽ ..." -->
-
-## 🤝 Let's Connect
-
-I'm always up for talking backend architecture, infra, or an interesting project. Reach out at **[rohandhungana.com.np](https://rohandhungana.com.np)**.
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:818cf8,100:e879f9&height=110&section=footer" width="100%" alt="footer" />
-</p>
+> Best way to reach me is [email](mailto:rohandhungana2002@gmail.com) or [LinkedIn](https://linkedin.com/in/rohan-dhungana). More about me at [rohandhungana.com.np](https://rohandhungana.com.np).
