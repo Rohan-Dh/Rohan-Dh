@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Rohan Dhungana — Backend Engineer">
+  <defs>
+    <!-- repeat spread + translating by one full width = seamless looping shimmer -->
+    <linearGradient id="shine" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse" spreadMethod="repeat">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.33" stop-color="#818cf8"/>
+      <stop offset="0.66" stop-color="#e879f9"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="900 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".6"/>
+      <stop offset="1" stop-color="#e879f9" stop-opacity=".6"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#30363d" stroke-width=".6"/>
+    </pattern>
+    <style>
+      .name { font: 800 66px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; letter-spacing: 5px; }
+      .sub  { font: 500 19px 'JetBrains Mono', 'Fira Code', Consolas, monospace; fill: #8b949e; }
+      .tag  { fill: #22d3ee; }
+      .in   { opacity: 0; animation: rise .9s ease-out forwards; }
+      .d2   { animation-delay: .5s; }
+      .cur  { animation: blink 1s steps(1) infinite; }
+      @keyframes rise  { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="#0d1117"/>
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="url(#grid)" opacity=".55"/>
+  <rect x="1" y="1" width="898" height="238" rx="18" fill="none" stroke="url(#edge)" stroke-width="2"/>
+
+  <!-- terminal dots -->
+  <circle cx="30" cy="28" r="6" fill="#ff5f56"/>
+  <circle cx="50" cy="28" r="6" fill="#ffbd2e"/>
+  <circle cx="70" cy="28" r="6" fill="#27c93f"/>
+
+  <g class="in">
+    <text x="450" y="126" text-anchor="middle" class="name" fill="url(#shine)" filter="url(#glow)">ROHAN DHUNGANA</text>
+  </g>
+  <g class="in d2">
+    <text x="450" y="178" text-anchor="middle" class="sub"><tspan class="tag">~$</tspan> backend engineer · apis · queues · infra<tspan class="cur tag">▌</tspan></text>
+  </g>
+</svg>
