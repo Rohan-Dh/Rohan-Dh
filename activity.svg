@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="260" viewBox="0 0 830 260" role="img" aria-label="Contributions in the last 30 days">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4c430" stop-opacity=".45"/><stop offset="1" stop-color="#f4c430" stop-opacity="0"/></linearGradient></defs>
+<text x="44" y="28" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#c1121f">Contributions · last 30 days</text>
+<line x1="44" x2="810" y1="220.0" y2="220.0" stroke="#d0d7de" stroke-dasharray="3 4"/><text x="34" y="224.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">0</text>
+<line x1="44" x2="810" y1="177.5" y2="177.5" stroke="#d0d7de" stroke-dasharray="3 4"/><text x="34" y="181.5" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">24</text>
+<line x1="44" x2="810" y1="135.0" y2="135.0" stroke="#d0d7de" stroke-dasharray="3 4"/><text x="34" y="139.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">48</text>
+<line x1="44" x2="810" y1="92.5" y2="92.5" stroke="#d0d7de" stroke-dasharray="3 4"/><text x="34" y="96.5" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">72</text>
+<line x1="44" x2="810" y1="50.0" y2="50.0" stroke="#d0d7de" stroke-dasharray="3 4"/><text x="34" y="54.0" text-anchor="end" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">96</text>
+<text x="44.0" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">06/11</text>
+<text x="176.1" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">11/11</text>
+<text x="308.1" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">16/11</text>
+<text x="440.2" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">21/11</text>
+<text x="572.3" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">26/11</text>
+<text x="704.3" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">01/12</text>
+<text x="810.0" y="246" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#57606a">05/12</text>
+<path d="M44.0 198.8 L70.4 220.0 L96.8 220.0 L123.2 220.0 L149.7 220.0 L176.1 220.0 L202.5 220.0 L228.9 220.0 L255.3 220.0 L281.7 177.5 L308.1 149.2 L334.6 170.4 L361.0 174.0 L387.4 216.5 L413.8 204.1 L440.2 220.0 L466.6 184.6 L493.0 179.3 L519.4 172.2 L545.9 143.9 L572.3 62.4 L598.7 186.4 L625.1 188.1 L651.5 55.3 L677.9 131.5 L704.3 115.5 L730.8 81.9 L757.2 200.5 L783.6 220.0 L810.0 220.0 L810.0 220 L44.0 220 Z" fill="url(#g)" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1s" dur=".8s" fill="freeze"/></path>
+<path d="M44.0 198.8 L70.4 220.0 L96.8 220.0 L123.2 220.0 L149.7 220.0 L176.1 220.0 L202.5 220.0 L228.9 220.0 L255.3 220.0 L281.7 177.5 L308.1 149.2 L334.6 170.4 L361.0 174.0 L387.4 216.5 L413.8 204.1 L440.2 220.0 L466.6 184.6 L493.0 179.3 L519.4 172.2 L545.9 143.9 L572.3 62.4 L598.7 186.4 L625.1 188.1 L651.5 55.3 L677.9 131.5 L704.3 115.5 L730.8 81.9 L757.2 200.5 L783.6 220.0 L810.0 220.0" fill="none" stroke="#c1121f" stroke-width="2.5" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1"><animate attributeName="stroke-dashoffset" from="1" to="0" dur="1.4s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/></path>
+<circle cx="44.0" cy="198.8" r="3.5" fill="#c1121f"><title>12</title></circle>
+<circle cx="281.7" cy="177.5" r="3.5" fill="#c1121f"><title>24</title></circle>
+<circle cx="308.1" cy="149.2" r="3.5" fill="#c1121f"><title>40</title></circle>
+<circle cx="334.6" cy="170.4" r="3.5" fill="#c1121f"><title>28</title></circle>
+<circle cx="361.0" cy="174.0" r="3.5" fill="#c1121f"><title>26</title></circle>
+<circle cx="387.4" cy="216.5" r="3.5" fill="#c1121f"><title>2</title></circle>
+<circle cx="413.8" cy="204.1" r="3.5" fill="#c1121f"><title>9</title></circle>
+<circle cx="466.6" cy="184.6" r="3.5" fill="#c1121f"><title>20</title></circle>
+<circle cx="493.0" cy="179.3" r="3.5" fill="#c1121f"><title>23</title></circle>
+<circle cx="519.4" cy="172.2" r="3.5" fill="#c1121f"><title>27</title></circle>
+<circle cx="545.9" cy="143.9" r="3.5" fill="#c1121f"><title>43</title></circle>
+<circle cx="572.3" cy="62.4" r="3.5" fill="#c1121f"><title>89</title></circle>
+<circle cx="598.7" cy="186.4" r="3.5" fill="#c1121f"><title>19</title></circle>
+<circle cx="625.1" cy="188.1" r="3.5" fill="#c1121f"><title>18</title></circle>
+<circle cx="651.5" cy="55.3" r="3.5" fill="#c1121f"><title>93</title></circle>
+<circle cx="677.9" cy="131.5" r="3.5" fill="#c1121f"><title>50</title></circle>
+<circle cx="704.3" cy="115.5" r="3.5" fill="#c1121f"><title>59</title></circle>
+<circle cx="730.8" cy="81.9" r="3.5" fill="#c1121f"><title>78</title></circle>
+<circle cx="757.2" cy="200.5" r="3.5" fill="#c1121f"><title>11</title></circle>
+</svg>
