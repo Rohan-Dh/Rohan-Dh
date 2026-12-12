@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="150" viewBox="0 0 420 150" role="img" aria-label="Most used languages">
+<style>.t{font:600 16px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}.l{font:400 13px -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}</style>
+<text x="20" y="28" class="t" fill="#c1121f">Most used languages</text>
+<clipPath id="bar"><rect x="20" y="46" width="380" height="8" rx="4"/></clipPath>
+<rect x="20" y="46" width="380" height="8" rx="4" fill="#eaeef2"/>
+<g clip-path="url(#bar)">
+<rect x="20.0" y="46" width="240.0" height="8" fill="#3178c6"/>
+<rect x="260.0" y="46" width="73.0" height="8" fill="#3572A5"/>
+<rect x="333.0" y="46" width="41.7" height="8" fill="#f1e05a"/>
+<rect x="374.6" y="46" width="16.4" height="8" fill="#555555"/>
+<rect x="391.0" y="46" width="5.8" height="8" fill="#89e051"/>
+<rect x="396.8" y="46" width="2.1" height="8" fill="#f34b7d"/>
+</g>
+<circle cx="25" cy="78" r="5" fill="#3178c6"/><text x="36" y="82" class="l" fill="#24292f">TypeScript <tspan fill="#57606a">63.2%</tspan></text>
+<circle cx="215" cy="78" r="5" fill="#3572A5"/><text x="226" y="82" class="l" fill="#24292f">Python <tspan fill="#57606a">19.2%</tspan></text>
+<circle cx="25" cy="102" r="5" fill="#f1e05a"/><text x="36" y="106" class="l" fill="#24292f">JavaScript <tspan fill="#57606a">11.0%</tspan></text>
+<circle cx="215" cy="102" r="5" fill="#555555"/><text x="226" y="106" class="l" fill="#24292f">C <tspan fill="#57606a">4.3%</tspan></text>
+<circle cx="25" cy="126" r="5" fill="#89e051"/><text x="36" y="130" class="l" fill="#24292f">Shell <tspan fill="#57606a">1.5%</tspan></text>
+<circle cx="215" cy="126" r="5" fill="#f34b7d"/><text x="226" y="130" class="l" fill="#24292f">C++ <tspan fill="#57606a">0.5%</tspan></text>
+</svg>
